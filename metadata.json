@@ -1,0 +1,5 @@
+{
+  "name": "Image Analyst",
+  "description": "Upload or paste images to extract text and analyze them with AI.",
+  "requestFramePermissions": []
+}
